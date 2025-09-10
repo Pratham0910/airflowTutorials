@@ -1,0 +1,47 @@
+airflow-webserver.pid
+airflow.db
+airflow.cfg
+logs/
+
+# --- Python compiled files ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# --- Virtual environment ---
+.venv/
+venv/
+env/
+ENV/
+.venv*/
+pip-wheel-metadata/
+
+# --- Packaging ---
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# --- Logs and databases ---
+*.log
+*.sqlite3
+*.db
+logs/
+*.pid
+
+# --- IDE/editor settings ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Airflow specific ---
+airflowEnv/
+dag_processor_manager/
+scheduler/
+dags/__pycache__/
+.DS_Store
+Thumbs.db
